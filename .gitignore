@@ -1,0 +1,15 @@
+# Source files / backups
+archivos/
+*.backup.*
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
